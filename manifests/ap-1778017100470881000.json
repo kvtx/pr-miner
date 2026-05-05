@@ -1,0 +1,13 @@
+{
+  "archive_id": 106,
+  "autopilot_run_id": "ap-1778017100470881000",
+  "candidate_count": 4,
+  "candidates": "candidates/ap-1778017100470881000.jsonl",
+  "created_at": "2026-05-05T23:10:45.388484+00:00",
+  "promotion_boundary": "Mined records are never promoted directly. Only reviewed decomposed targets may be submitted to Cortex, and resulting diffs must pass Cortex review/promotion gates.",
+  "purpose": "External corpus boundary for PR-mined self-improvement inputs. This repo stores mined data and review/decomposition artifacts outside Cortex source.",
+  "raw_mined_prs": "raw/mined-prs/ap-1778017100470881000.jsonl",
+  "review_queue": "reviews/ap-1778017100470881000.json",
+  "schema_version": 1,
+  "upstream_trace_bundle": "/Users/ronsano/cortex/cortex-autopilot-prminer-clean/.cortex/harness-runs/archive-106/candidates/106"
+}

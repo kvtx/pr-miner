@@ -1,0 +1,9 @@
+{
+  "candidate_count": 4,
+  "created_at": "2026-05-05T23:10:45.388224+00:00",
+  "decisions": [],
+  "policy": "review candidates, reject noise/sync merges, decompose accepted records into scoped targets before any Cortex run",
+  "review_id": "review-queue-ap-1778017100470881000",
+  "source_candidates": "candidates/ap-1778017100470881000.jsonl",
+  "status": "queued_for_review"
+}
